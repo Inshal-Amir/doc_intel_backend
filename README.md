@@ -1,8 +1,3 @@
-Here is the updated and complete content for the `README.md` file. This single block includes the System Architecture, Project Structure, **Setup & Installation**, How to Run, and API documentation all in one place.
-
-You can copy this entire block and save it as `README.md` in your project folder.
-
-```markdown
 # 🧠 Mini AI Document Intelligence Agent
 
 A robust, modular backend system designed to ingest documents (PDFs, Images), process them using AI agents, and allow users to ask questions via a chat interface. This project demonstrates a **multi-agent workflow**, **RAG (Retrieval-Augmented Generation)**, and **clean architecture**.
